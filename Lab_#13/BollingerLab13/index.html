@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Week 13 - Form Validation</title>
+
+    <style>
+        .error {
+            color: red;
+        }
+
+        .success {
+            color: green;
+        }
+
+        form {
+            display: grid;
+            gap: 10px;
+            max-width: 400px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            padding: 8px;
+        }
+
+        button {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Contact Form</h1>
+
+    <form id="contactForm" novalidate>
+
+        <!-- Name -->
+        <label for="username">Name:</label>
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter your name"
+            required
+        >
+        <p id="usernameError" class="error"></p>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+        <p id="emailError" class="error"></p>
+
+        <!-- Age -->
+        <label for="age">Age:</label>
+        <input
+            type="number"
+            id="age"
+            placeholder="Enter your age"
+            min="1"
+            required
+        >
+        <p id="ageError" class="error"></p>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+
+    </form>
+
+<!-- Success Message -->
+<p id="successMessage" class="success"></p>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
