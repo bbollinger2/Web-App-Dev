@@ -10,3 +10,4 @@
 
 [database.migrations]
   path = "netlify/database/migrations"
+
