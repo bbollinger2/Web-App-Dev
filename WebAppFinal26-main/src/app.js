@@ -47,7 +47,6 @@ async function addItem() {
 
   await fetch("/api/add-item", {
     method: "POST",
-    headers: {"Content-Type": "application/json",},
     body: JSON.stringify({ title: title, genre: genre }),
   });
 
@@ -76,7 +75,6 @@ async function editItem(id) {
 
   await fetch("/api/update-item", {
     method: "POST",
-    headers: {"Content-Type": "application/json",},
     body: JSON.stringify({ id: id, title: newTitle, genre: newGenre }),
   });
 
@@ -92,7 +90,6 @@ async function deleteItem(id) {
 
   await fetch("/api/delete-item", {
     method: "POST",
-    headers: {"Content-Type": "application/json",},
     body: JSON.stringify({ id: id }),
   });
 
