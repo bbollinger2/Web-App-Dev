@@ -7,3 +7,6 @@
 [functions]
   # The folder that holds your serverless functions (your "backend")
   directory = "netlify/functions"
+
+[database.migrations]
+  path = "netlify/database/migrations"
